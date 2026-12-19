@@ -1,0 +1,3 @@
+lit le dossier motif comprend les principe fait un rapport de Projet Industriel pour CNTS_CRTS.docx consulter le dossier CNTS-CRTS si necessaire
+
+NB : Attention ne sort pas du cadre le theme du IP est << Conception et développement d'une plateforme de gestion des donneurs de sang adaptée au réseau CNTS/CRTS du Niger. >>
